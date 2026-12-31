@@ -7,7 +7,7 @@ I'm interested in robotics, hardware, and building products that solve real prob
 ## Featured projects
 
 - **NightShyft Campus Delivery** — Founder of a late-night campus delivery service, now nearing launch, that brings students their delivery orders where outside drivers cannot enter. I defined the customer, courier, and admin features and deployed the web app on Cloudflare Workers with a D1 database.
-- **Arduino Rover Prototype** — Built a two-wheel-drive rover with an Arduino UNO R4 Minima, TB6612FNG motor driver, and geared DC motors. I isolated a motor fault by testing each channel, then corrected the wiring and code to achieve forward, stop, and reverse.
+- **[Arduino Rover Prototype](https://github.com/kazenebusiness-star/arduino-rover-prototype)** — Built a two-wheel-drive rover with an Arduino UNO R4 Minima, TB6612FNG motor driver, and geared DC motors. I isolated a motor fault by testing each channel, then corrected the wiring and code to achieve forward, stop, and reverse.
 - **Robotics Foundations** — Independent study verifying circuit behavior in Tinkercad and Falstad, plus a Python current calculator with CSV trial logging and Git-tracked lab notes.
 - **Warren Truss Bridge** — Co-designed and built a 362 g wooden bridge that held the full 191.8 lb test load over a 30 cm span without failing.
 - **Tank Cost Optimization** — Modeled two 500 m³ tank designs in Excel and identified a flat-top design with 20.6% lower modeled construction cost.
